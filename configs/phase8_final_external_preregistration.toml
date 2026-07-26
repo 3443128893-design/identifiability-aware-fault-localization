@@ -1,0 +1,48 @@
+protocol_id = "phase8_epri_ckt7_final_external_v1"
+frozen_at = "2026-07-13T21:45:00+08:00"
+status = "frozen before Circuit 7 model compilation, fault generation, or response inspection"
+
+[integrity]
+development_feeders = ["IEEE 123", "IEEE 8500", "EPRI Circuit 5"]
+final_external_feeder = "EPRI Circuit 7"
+official_source_revision = 4166
+circuit7_base_topology_inspected = false
+circuit7_fault_responses_inspected = false
+no_additional_external_feeder_if_unsupported = true
+ieee123_locked_topology_accessed = false
+
+[data]
+fault_candidate_rule = "enabled three-phase lines whose terminal-1 bus has kVBase >= 4.0 and whose two terminals share phases 1,2,3"
+samples_per_faulted_line = 24
+train_samples_per_line = 16
+validation_samples_per_line = 4
+test_samples_per_line = 4
+healthy_scenarios = 300
+source_mvasc3 = [200.0, 500.0, 1000.0]
+source_mvasc1 = [140.0, 350.0, 700.0]
+load_multiplier_range = [0.70, 1.30]
+fault_resistance_bins_ohm = [[0.01, 0.1], [0.1, 1.0], [1.0, 10.0], [10.0, 100.0]]
+random_seed = 20260718
+
+[method]
+primary_task = "topology-defined protection-zone localization"
+secondary_task = "exact faulted-line localization"
+zone_construction = "deterministic farthest-point graph Voronoi using topology only"
+target_lines_per_zone = 10
+sensor_budget_rule = "ceil(0.10 * candidate_sensor_bus_count)"
+placement = "facility-location coverage"
+tau_hops = 30.0
+response = "L2-normalized mean absolute three-phase voltage-change signature"
+classifier = "cosine nearest class prototype"
+placement_or_classifier_tuning_on_circuit7 = false
+baselines = ["random placement over 50 fixed seeds", "degree ranking"]
+
+[evaluation]
+primary_metrics = ["test zone Macro-F1", "test zone Top-3 accuracy"]
+secondary_metrics = ["zone accuracy", "exact-line Macro-F1", "exact-line Top-10 accuracy"]
+absolute_support_rule = "zone Macro-F1 >= 0.30 and zone Top-3 accuracy >= 0.70"
+placement_support_rule = "facility-coverage zone Macro-F1 exceeds the median of 50 random placements"
+hierarchy_descriptive_rule = "zone Macro-F1 is at least three times exact-line Macro-F1 at the same sensors"
+overall_support_rule = "all three rules are met"
+fallback = "report unsupported without selecting another external feeder or unlocking the IEEE 123 test topology"
+

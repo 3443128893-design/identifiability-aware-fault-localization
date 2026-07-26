@@ -1,0 +1,19 @@
+{
+  "dataset_version": "ieee123_phase5_seed3",
+  "shape": [
+    15860,
+    130,
+    3,
+    6
+  ],
+  "dtype": "float32",
+  "feature_names": [
+    "prefault_voltage_pu",
+    "postevent_voltage_pu",
+    "voltage_change_pu",
+    "sin_angle_change",
+    "cos_angle_change",
+    "availability_mask"
+  ],
+  "test_labels_or_split_used": false
+}

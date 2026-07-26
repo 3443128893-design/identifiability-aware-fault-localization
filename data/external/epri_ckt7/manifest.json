@@ -1,0 +1,61 @@
+{
+  "source_revision": 4166,
+  "source_root": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7",
+  "files": {
+    "Master_ckt7.dss": {
+      "bytes": 747,
+      "sha256": "407d6ba7f0d62cf32ecc684f68e6f5933a69154bbf3383296b27d871b27a2bb8",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/Master_ckt7.dss?format=raw"
+    },
+    "Loadshapes_ckt7.dss": {
+      "bytes": 2916486,
+      "sha256": "cdc313c9470fa3a3317fa88d355499fafb94e023775903de49bf69976a28c20f",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/Loadshapes_ckt7.dss?format=raw"
+    },
+    "Substation_ckt7.dss": {
+      "bytes": 4152,
+      "sha256": "f4e399c950fac4217f6660a3168e7cc3d2e7147b9f01b7d5e60afff7b2bbd353",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/Substation_ckt7.dss?format=raw"
+    },
+    "LineCodes_ckt7.dss": {
+      "bytes": 28649,
+      "sha256": "f42b7816967cc9993f0ebb3a3078efca78dc2256be9eb8c8c46b38d1d8281720",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/LineCodes_ckt7.dss?format=raw"
+    },
+    "Lines_ckt7.dss": {
+      "bytes": 31579,
+      "sha256": "1b5773e1852b2b8401e3216ac9244ed439f692c68bda8b09ca8d998322376260",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/Lines_ckt7.dss?format=raw"
+    },
+    "Services_ckt7.dss": {
+      "bytes": 98081,
+      "sha256": "7bf17369192603b5a1d3f55b7ae70cd20867a970dd57af79214ec1c449ad5821",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/Services_ckt7.dss?format=raw"
+    },
+    "Load_XFMR_ckt7.dss": {
+      "bytes": 28435,
+      "sha256": "2786c9d323178e306d6174a00277bccfc24d56606d86977ca78e5f2cb3cdf758",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/Load_XFMR_ckt7.dss?format=raw"
+    },
+    "Loads_ckt7.dss": {
+      "bytes": 143596,
+      "sha256": "bb9133372f66943efb94db6dfbf6c1703e8287afd4f02f2a2e33f81741b6985c",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/Loads_ckt7.dss?format=raw"
+    },
+    "Capacitors_ckt7.dss": {
+      "bytes": 391,
+      "sha256": "fd7878dd6868acf4fd1c3de3334d1da6a283ca257110ed193d116ee021301b95",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/Capacitors_ckt7.dss?format=raw"
+    },
+    "AllocationFactors.dss": {
+      "bytes": 37268,
+      "sha256": "c7d572f533f84897b6cf7901aa989cf1ba5a3c94f49c1fb39afb2cd282bd9503",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/AllocationFactors.dss?format=raw"
+    },
+    "BusCoords_ckt7.dss": {
+      "bytes": 6912,
+      "sha256": "45b72ad8562995fad79d185a167f12afbd49751a9611ef8e9b942dc8eb407d9a",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt7/BusCoords_ckt7.dss?format=raw"
+    }
+  }
+}

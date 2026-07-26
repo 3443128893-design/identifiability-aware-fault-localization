@@ -1,0 +1,40 @@
+{
+  "official_master": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-07-12\\sci-sci\\data\\external\\ieee8500\\Master.dss",
+  "converged": true,
+  "buses": 4876,
+  "nodes": 8531,
+  "lines": 3703,
+  "loads": 1177,
+  "transformers": 1190,
+  "voltage_min_pu": 0.9267477537242987,
+  "voltage_max_pu": 1.0528624439833925,
+  "source_calibration": [
+    {
+      "mvasc3": 200.0,
+      "mvasc1": 140.0,
+      "source_base_kv": 115.0,
+      "source_pu": 1.05,
+      "expected_3ph_current_a": 1054.2917959114905,
+      "measured_3ph_current_a": 1054.291527641744,
+      "relative_error": 2.5445493116545656e-07
+    },
+    {
+      "mvasc3": 500.0,
+      "mvasc1": 350.0,
+      "source_base_kv": 115.0,
+      "source_pu": 1.05,
+      "expected_3ph_current_a": 2635.7294897787265,
+      "measured_3ph_current_a": 2635.7282241592166,
+      "relative_error": 4.801780739755638e-07
+    },
+    {
+      "mvasc3": 1000.0,
+      "mvasc1": 700.0,
+      "source_base_kv": 115.0,
+      "source_pu": 1.05,
+      "expected_3ph_current_a": 5271.458979557453,
+      "measured_3ph_current_a": 5271.454465109474,
+      "relative_error": 8.563944055331744e-07
+    }
+  ]
+}

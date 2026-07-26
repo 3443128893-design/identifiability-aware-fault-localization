@@ -1,0 +1,20 @@
+version = "phase3_topology_holdout_v1"
+grouping_key = "topology_id"
+
+[train]
+topologies = ["base", "tie7_open_l51", "tie7_open_l45", "tie7_open_l36"]
+
+[validation]
+topologies = ["tie7_open_l68"]
+
+[test]
+topologies = ["tie7_open_l105"]
+locked = true
+
+[rules]
+fit_normalization_on = "train only"
+fit_sensor_scores_on = "train only"
+model_selection_on = "validation only"
+final_reporting_on = "test once after model and placement selection"
+row_wise_random_split = false
+

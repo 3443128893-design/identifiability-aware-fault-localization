@@ -1,0 +1,31 @@
+{
+  "analysis_role": "post-hoc development engineering ablation",
+  "locked_test_used": false,
+  "selected_electrical_tau": 2.0,
+  "selection_rule": "highest first-dataset validation Macro-F1 over tau in {1,2,3,5,8}",
+  "replicates": 15,
+  "aggregate": [
+    {
+      "placement": "electrical_facility_tau_2",
+      "macro_f1_mean": 0.3320123790591801,
+      "macro_f1_std": 0.006863889841418115,
+      "accuracy_mean": 0.3576708626883268,
+      "top3_mean": 0.559598354527515
+    },
+    {
+      "placement": "hop_facility_tau_8",
+      "macro_f1_mean": 0.33004096836834174,
+      "macro_f1_std": 0.007146918338260631,
+      "accuracy_mean": 0.35544680855481864,
+      "top3_mean": 0.5550889998964014
+    }
+  ],
+  "electrical_minus_hop_macro_f1": {
+    "mean": 0.0019714106908383083,
+    "paired_bootstrap_95ci": [
+      -0.000930180670113096,
+      0.005071582695128111
+    ]
+  },
+  "elapsed_seconds": 160.71268840000266
+}

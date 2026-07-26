@@ -1,0 +1,63 @@
+{
+  "model": "two fixed normalized-adjacency propagation steps + one-hidden-layer MLP",
+  "is_trainable_gnn": false,
+  "reason": "Native PyTorch DLL loading blocked by Windows code-integrity policy",
+  "selection_split": "validation topology only",
+  "test_split_evaluated": false,
+  "results": [
+    {
+      "placement": "train_voltage_sensitivity",
+      "budget": 30,
+      "accuracy": 0.008547008547008548,
+      "macro_f1": 0.00014486455164421265,
+      "top3_accuracy": 0.02564102564102564,
+      "fit_predict_seconds": 21.313996899989434,
+      "iterations": 38
+    },
+    {
+      "placement": "multi_topology_coverage",
+      "budget": 15,
+      "accuracy": 0.008547008547008548,
+      "macro_f1": 0.00014486455164421265,
+      "top3_accuracy": 0.02564102564102564,
+      "fit_predict_seconds": 18.051516599953175,
+      "iterations": 34
+    },
+    {
+      "placement": "multi_topology_coverage",
+      "budget": 30,
+      "accuracy": 0.008547008547008548,
+      "macro_f1": 0.00014486455164421265,
+      "top3_accuracy": 0.02564102564102564,
+      "fit_predict_seconds": 19.63392809999641,
+      "iterations": 37
+    },
+    {
+      "placement": "hybrid_alpha_0.5",
+      "budget": 10,
+      "accuracy": 0.008547008547008548,
+      "macro_f1": 0.00014486455164421265,
+      "top3_accuracy": 0.02564102564102564,
+      "fit_predict_seconds": 22.696162199950777,
+      "iterations": 42
+    },
+    {
+      "placement": "hybrid_alpha_0.5",
+      "budget": 20,
+      "accuracy": 0.008547008547008548,
+      "macro_f1": 0.00014486455164421265,
+      "top3_accuracy": 0.02564102564102564,
+      "fit_predict_seconds": 22.151145900017582,
+      "iterations": 42
+    },
+    {
+      "placement": "hybrid_alpha_0.5",
+      "budget": 30,
+      "accuracy": 0.008547008547008548,
+      "macro_f1": 0.00014486455164421265,
+      "top3_accuracy": 0.02564102564102564,
+      "fit_predict_seconds": 28.85846949997358,
+      "iterations": 55
+    }
+  ]
+}

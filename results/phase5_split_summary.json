@@ -1,0 +1,35 @@
+{
+  "version": "phase5_topology_holdout_v1",
+  "counts": {
+    "test": 2640,
+    "train": 10580,
+    "validation": 2640
+  },
+  "operational_counts": {
+    "test": 2586,
+    "train": 10468,
+    "validation": 2606
+  },
+  "stress_counts": {
+    "test": 54,
+    "train": 112,
+    "validation": 34
+  },
+  "topologies": {
+    "train": [
+      "base",
+      "tie7_open_l36",
+      "tie7_open_l45",
+      "tie7_open_l51"
+    ],
+    "validation": [
+      "tie7_open_l68"
+    ],
+    "test": [
+      "tie7_open_l105"
+    ]
+  },
+  "main_results_filter": "operational_prefault == 1",
+  "stress_results_filter": "operational_prefault == 0",
+  "test_locked": true
+}

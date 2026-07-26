@@ -1,0 +1,32 @@
+[source]
+base_kv = 4.16
+nominal_mvasc3 = 100.0
+nominal_mvasc1 = 70.0
+x1r1 = 10.0
+x0r0 = 3.0
+sensitivity_mvasc3 = [50.0, 100.0, 200.0]
+sensitivity_mvasc1 = [35.0, 70.0, 140.0]
+
+[topologies]
+ids = ["base", "tie7_open_l51", "tie7_open_l45", "tie7_open_l36", "tie7_open_l68", "tie7_open_l105"]
+
+[pv]
+placement_buses = ["35", "60", "76", "101"]
+nameplate_penetration = [0.0, 0.2, 0.4, 0.6]
+irradiance_min = 0.30
+irradiance_max = 1.00
+total_base_load_kw = 3490.0
+inverter_kva_to_pmpp = 1.10
+
+[sampling]
+seed = 20260713
+samples_per_active_line_per_topology = 3
+healthy_samples_per_topology = 60
+load_multiplier_min = 0.60
+load_multiplier_max = 1.40
+fault_resistance_bins_ohm = [[0.01, 0.1], [0.1, 1.0], [1.0, 10.0], [10.0, 100.0]]
+
+[scope]
+fault_location = "original downstream terminal of each active line"
+fault_types = ["AG", "BG", "CG", "AB", "AC", "BC", "ABG", "ACG", "BCG", "ABCG"]
+pv_fault_model = "OpenDSS snapshot PVSystem; not an EMT or protection-grade inverter transient model"

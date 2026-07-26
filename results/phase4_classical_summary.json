@@ -1,0 +1,145 @@
+{
+  "result_rows": 100,
+  "models": [
+    "logistic",
+    "random_forest"
+  ],
+  "placements": [
+    "hybrid_alpha_0.5",
+    "mean_degree",
+    "multi_topology_coverage",
+    "random",
+    "train_voltage_sensitivity"
+  ],
+  "budgets": [
+    5,
+    10,
+    15,
+    20,
+    30
+  ],
+  "selection_split": "validation topology only",
+  "test_split_evaluated": false,
+  "best_validation_faulted_section": [
+    {
+      "task": "faulted_section",
+      "placement": "hybrid_alpha_0.5",
+      "budget": 30,
+      "model": "random_forest",
+      "accuracy": 0.32763532763532766,
+      "balanced_accuracy": 0.3276353276353276,
+      "macro_f1": 0.3033676200342867,
+      "top3_accuracy": 0.47863247863247865,
+      "roc_auc": "",
+      "fit_predict_seconds": 5.4113977999659255
+    },
+    {
+      "task": "faulted_section",
+      "placement": "multi_topology_coverage",
+      "budget": 15,
+      "model": "random_forest",
+      "accuracy": 0.3162393162393162,
+      "balanced_accuracy": 0.3162393162393163,
+      "macro_f1": 0.2958868344461565,
+      "top3_accuracy": 0.4928774928774929,
+      "roc_auc": "",
+      "fit_predict_seconds": 4.289906300022267
+    },
+    {
+      "task": "faulted_section",
+      "placement": "multi_topology_coverage",
+      "budget": 30,
+      "model": "random_forest",
+      "accuracy": 0.31054131054131057,
+      "balanced_accuracy": 0.31054131054131057,
+      "macro_f1": 0.2953314105856479,
+      "top3_accuracy": 0.5042735042735043,
+      "roc_auc": "",
+      "fit_predict_seconds": 5.7161401999183
+    },
+    {
+      "task": "faulted_section",
+      "placement": "hybrid_alpha_0.5",
+      "budget": 20,
+      "model": "random_forest",
+      "accuracy": 0.3190883190883191,
+      "balanced_accuracy": 0.31908831908831903,
+      "macro_f1": 0.29162631154156576,
+      "top3_accuracy": 0.4444444444444444,
+      "roc_auc": "",
+      "fit_predict_seconds": 4.06338720000349
+    },
+    {
+      "task": "faulted_section",
+      "placement": "multi_topology_coverage",
+      "budget": 10,
+      "model": "random_forest",
+      "accuracy": 0.30484330484330485,
+      "balanced_accuracy": 0.3048433048433048,
+      "macro_f1": 0.2798945404877608,
+      "top3_accuracy": 0.4672364672364672,
+      "roc_auc": "",
+      "fit_predict_seconds": 3.958319199969992
+    },
+    {
+      "task": "faulted_section",
+      "placement": "random",
+      "budget": 30,
+      "model": "random_forest",
+      "accuracy": 0.29914529914529914,
+      "balanced_accuracy": 0.2991452991452992,
+      "macro_f1": 0.2782705994570401,
+      "top3_accuracy": 0.4757834757834758,
+      "roc_auc": "",
+      "fit_predict_seconds": 4.68631739995908
+    },
+    {
+      "task": "faulted_section",
+      "placement": "hybrid_alpha_0.5",
+      "budget": 10,
+      "model": "random_forest",
+      "accuracy": 0.2934472934472934,
+      "balanced_accuracy": 0.2934472934472934,
+      "macro_f1": 0.2747914514863667,
+      "top3_accuracy": 0.452991452991453,
+      "roc_auc": "",
+      "fit_predict_seconds": 3.6771202000090852
+    },
+    {
+      "task": "faulted_section",
+      "placement": "multi_topology_coverage",
+      "budget": 20,
+      "model": "random_forest",
+      "accuracy": 0.29914529914529914,
+      "balanced_accuracy": 0.2991452991452992,
+      "macro_f1": 0.2714178947229795,
+      "top3_accuracy": 0.4928774928774929,
+      "roc_auc": "",
+      "fit_predict_seconds": 4.677325300057419
+    },
+    {
+      "task": "faulted_section",
+      "placement": "random",
+      "budget": 20,
+      "model": "random_forest",
+      "accuracy": 0.28774928774928776,
+      "balanced_accuracy": 0.28774928774928776,
+      "macro_f1": 0.2711460855528652,
+      "top3_accuracy": 0.46438746438746437,
+      "roc_auc": "",
+      "fit_predict_seconds": 3.5123594999313354
+    },
+    {
+      "task": "faulted_section",
+      "placement": "hybrid_alpha_0.5",
+      "budget": 15,
+      "model": "random_forest",
+      "accuracy": 0.28774928774928776,
+      "balanced_accuracy": 0.2877492877492877,
+      "macro_f1": 0.2693521168097439,
+      "top3_accuracy": 0.4586894586894587,
+      "roc_auc": "",
+      "fit_predict_seconds": 4.139290999970399
+    }
+  ]
+}

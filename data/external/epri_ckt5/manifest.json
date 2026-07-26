@@ -1,0 +1,76 @@
+{
+  "source_revision": 4166,
+  "source_root": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5",
+  "files": {
+    "Buscoords_ckt5.dss": {
+      "bytes": 31110,
+      "sha256": "efb1330719f7048fdd5de53a4a4908f5869759a53e2eb9b05c115ececbbde89d",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Buscoords_ckt5.dss?format=raw"
+    },
+    "Capacitors_ckt5.dss": {
+      "bytes": 1532,
+      "sha256": "bbc3ec04fa4c292f2198fa4e61a06625d04755307624925aab3011187aa80e55",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Capacitors_ckt5.dss?format=raw"
+    },
+    "Generators_ckt5.dss": {
+      "bytes": 27,
+      "sha256": "9024f36ee01deadcde965038e4c275c0f61a8f9a9f4e2f5e20e0dc43ae0a94c6",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Generators_ckt5.dss?format=raw"
+    },
+    "LineCodes_ckt5.dss": {
+      "bytes": 392,
+      "sha256": "27e26f60a4b22f4557424f601b94a81a1971496622519d65c66611139af082e3",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/LineCodes_ckt5.dss?format=raw"
+    },
+    "LineGeometry_ckt5.dss": {
+      "bytes": 8252,
+      "sha256": "e69e0db6af0acc2314a45b68c025e416c4db6c0f65debf0acc28d28593f11726",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/LineGeometry_ckt5.dss?format=raw"
+    },
+    "Lines_ckt5.dss": {
+      "bytes": 248411,
+      "sha256": "c84a1af20854d1f2c7defd09baddb62fcde68a2a9476513654719f84dc7027d8",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Lines_ckt5.dss?format=raw"
+    },
+    "Loads_ckt5.dss": {
+      "bytes": 476017,
+      "sha256": "3bd21b205acf26213a97dc612c219024128e2f4c5b92f1940ba1f399d1839159",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Loads_ckt5.dss?format=raw"
+    },
+    "Loadshapes_ckt5.dss": {
+      "bytes": 262974,
+      "sha256": "ae32c21dc5659b8336e0efb1805e07179bda66f185929e699f9701102f0be387",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Loadshapes_ckt5.dss?format=raw"
+    },
+    "Master_ckt5.dss": {
+      "bytes": 622,
+      "sha256": "33b3b2adbc82f95858c46375bcc244238b85a9a928681a3bd373016743ceec12",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Master_ckt5.dss?format=raw"
+    },
+    "Monitors_ckt5.dss": {
+      "bytes": 437,
+      "sha256": "b21c207e7b68567fd7ad2fa53fa65e432e0d833b358f2a17894a0055b74d163c",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Monitors_ckt5.dss?format=raw"
+    },
+    "Regulators_ckt5.dss": {
+      "bytes": 28,
+      "sha256": "cca5076e5b6a072b518f7af5e6f4b357a3e91a9daebcc0904e356427682b1423",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Regulators_ckt5.dss?format=raw"
+    },
+    "Transformers_ckt5.dss": {
+      "bytes": 510,
+      "sha256": "f4a0d2c6c2630de37db767d4f0fe7bfd769e1253274b552466bdf53607fadc7d",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/Transformers_ckt5.dss?format=raw"
+    },
+    "WireData_ckt5.dss": {
+      "bytes": 1229,
+      "sha256": "5a49e0e80cb1253cf47d6e01d6b328a93a3e3d593b0f8642b968d04070442142",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/WireData_ckt5.dss?format=raw"
+    },
+    "XFR_Loads_ckt5.dss": {
+      "bytes": 112018,
+      "sha256": "f4de7a03ac21dc1d498aad3b828d59cbf940669ab0f3bd7e0675f275aa7e0df5",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/EPRITestCircuits/ckt5/XFR_Loads_ckt5.dss?format=raw"
+    }
+  }
+}

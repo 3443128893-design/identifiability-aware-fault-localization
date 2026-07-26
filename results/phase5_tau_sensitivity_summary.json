@@ -1,0 +1,132 @@
+{
+  "dataset_version": "ieee123_phase5_robust_v1",
+  "development_filter": "operational_prefault == 1",
+  "train_rows": 10468,
+  "validation_rows": 2606,
+  "test_split_evaluated": false,
+  "comparisons": 5,
+  "best_validation_localization": [
+    {
+      "task": "faulted_section",
+      "placement": "submodular_tau_8",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.36418685121107264,
+      "balanced_accuracy": 0.3638601489478683,
+      "macro_f1": 0.3371228542897142,
+      "top3_accuracy": 0.5428200692041523,
+      "roc_auc": NaN,
+      "fit_predict_seconds": 15.934447399922647
+    },
+    {
+      "task": "faulted_section",
+      "placement": "submodular_tau_3",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.356401384083045,
+      "balanced_accuracy": 0.35609286749637625,
+      "macro_f1": 0.32884636374415105,
+      "top3_accuracy": 0.5553633217993079,
+      "roc_auc": NaN,
+      "fit_predict_seconds": 15.211544999969192
+    },
+    {
+      "task": "faulted_section",
+      "placement": "submodular_tau_5",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.3559688581314879,
+      "balanced_accuracy": 0.355737991702904,
+      "macro_f1": 0.3278947273839597,
+      "top3_accuracy": 0.5467128027681661,
+      "roc_auc": NaN,
+      "fit_predict_seconds": 12.499877599999309
+    },
+    {
+      "task": "faulted_section",
+      "placement": "submodular_tau_1",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.3486159169550173,
+      "balanced_accuracy": 0.34815314639876044,
+      "macro_f1": 0.32348422552050227,
+      "top3_accuracy": 0.546280276816609,
+      "roc_auc": NaN,
+      "fit_predict_seconds": 13.53897719993256
+    },
+    {
+      "task": "faulted_section",
+      "placement": "submodular_tau_2",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.3490484429065744,
+      "balanced_accuracy": 0.34880791722896987,
+      "macro_f1": 0.32107390629754495,
+      "top3_accuracy": 0.5501730103806228,
+      "roc_auc": NaN,
+      "fit_predict_seconds": 14.567110900068656
+    }
+  ],
+  "best_validation_detection": [
+    {
+      "task": "fault_detection",
+      "placement": "submodular_tau_3",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.9992325402916347,
+      "balanced_accuracy": 0.9980830567521126,
+      "macro_f1": 0.9980830567521126,
+      "top3_accuracy": NaN,
+      "roc_auc": 0.9999941152931761,
+      "fit_predict_seconds": NaN
+    },
+    {
+      "task": "fault_detection",
+      "placement": "submodular_tau_5",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.9992325402916347,
+      "balanced_accuracy": 0.9980830567521126,
+      "macro_f1": 0.9980830567521126,
+      "top3_accuracy": NaN,
+      "roc_auc": 0.9999941152931762,
+      "fit_predict_seconds": NaN
+    },
+    {
+      "task": "fault_detection",
+      "placement": "submodular_tau_2",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.998848810437452,
+      "balanced_accuracy": 0.9978667937763341,
+      "macro_f1": 0.9971288460627401,
+      "top3_accuracy": NaN,
+      "roc_auc": 0.9999941152931761,
+      "fit_predict_seconds": NaN
+    },
+    {
+      "task": "fault_detection",
+      "placement": "submodular_tau_8",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.998848810437452,
+      "balanced_accuracy": 0.9978667937763341,
+      "macro_f1": 0.9971288460627401,
+      "top3_accuracy": NaN,
+      "roc_auc": 0.9999955864698821,
+      "fit_predict_seconds": NaN
+    },
+    {
+      "task": "fault_detection",
+      "placement": "submodular_tau_1",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.9984650805832693,
+      "balanced_accuracy": 0.9976505308005554,
+      "macro_f1": 0.9961774563803181,
+      "top3_accuracy": NaN,
+      "roc_auc": 0.9999941152931762,
+      "fit_predict_seconds": NaN
+    }
+  ]
+}

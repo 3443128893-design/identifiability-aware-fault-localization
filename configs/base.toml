@@ -1,0 +1,23 @@
+[project]
+seed = 20260713
+primary_feeder = "ieee123"
+secondary_feeder = "ieee33"
+
+[simulation]
+load_multiplier_min = 0.50
+load_multiplier_max = 1.50
+pv_penetration_levels = [0.0, 0.2, 0.4, 0.6, 0.8]
+fault_resistance_ohm = [0.01, 0.1, 1.0, 10.0, 50.0, 100.0]
+fault_types = ["AG", "BG", "CG", "AB", "BC", "CA", "ABG", "BCG", "CAG", "ABC"]
+measurement_noise_percent = [0.0, 0.5, 1.0, 2.0]
+missing_measurement_percent = [0.0, 0.1, 0.2, 0.3, 0.4]
+
+[sensor_budget]
+counts_ieee33 = [3, 5, 8, 10, 15]
+counts_ieee123 = [5, 10, 15, 20, 30]
+
+[evaluation]
+random_repeats = 5
+primary_metric = "macro_f1"
+secondary_metrics = ["balanced_accuracy", "top3_accuracy", "ece", "latency_ms"]
+

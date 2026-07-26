@@ -1,0 +1,80 @@
+{
+  "protocol_id": "phase7_epri_ckt5_external_v1",
+  "one_shot_external_evaluation_completed": true,
+  "test_scenarios": 812,
+  "zones": 21,
+  "primary_budget": 21,
+  "fixed_placement_test_results": [
+    {
+      "placement": "frozen_zone_logdet_beta_0.10_tau_30",
+      "budget": 21,
+      "split": "test",
+      "zone_accuracy": 0.4125615763546798,
+      "zone_macro_f1": 0.4050258208690705,
+      "zone_top3_accuracy": 0.8029556650246306,
+      "exact_line_accuracy": 0.08620689655172414,
+      "exact_line_macro_f1": 0.07084234069550942,
+      "exact_line_top10_accuracy": 0.5049261083743842
+    },
+    {
+      "placement": "facility_coverage_tau_30",
+      "budget": 21,
+      "split": "test",
+      "zone_accuracy": 0.4088669950738916,
+      "zone_macro_f1": 0.39993609806112657,
+      "zone_top3_accuracy": 0.8041871921182266,
+      "exact_line_accuracy": 0.08374384236453201,
+      "exact_line_macro_f1": 0.06569086156581772,
+      "exact_line_top10_accuracy": 0.5024630541871922
+    },
+    {
+      "placement": "degree_ranking",
+      "budget": 21,
+      "split": "test",
+      "zone_accuracy": 0.3916256157635468,
+      "zone_macro_f1": 0.37356329910460595,
+      "zone_top3_accuracy": 0.7647783251231527,
+      "exact_line_accuracy": 0.07266009852216748,
+      "exact_line_macro_f1": 0.057536530979241135,
+      "exact_line_top10_accuracy": 0.4667487684729064
+    }
+  ],
+  "random_50_test_summary": {
+    "zone_accuracy": {
+      "mean": 0.3824630541871922,
+      "std": 0.027407270565392945,
+      "min": 0.3017241379310345,
+      "max": 0.4224137931034483
+    },
+    "zone_macro_f1": {
+      "mean": 0.3684744142848354,
+      "std": 0.03196049132092946,
+      "min": 0.2747749084888611,
+      "max": 0.4159687372763075
+    },
+    "zone_top3_accuracy": {
+      "mean": 0.776576354679803,
+      "std": 0.02305062799096355,
+      "min": 0.7155172413793104,
+      "max": 0.8078817733990148
+    },
+    "exact_line_top10_accuracy": {
+      "mean": 0.465615763546798,
+      "std": 0.024725663312844894,
+      "min": 0.39901477832512317,
+      "max": 0.5098522167487685
+    }
+  },
+  "confirmatory_bootstrap": {
+    "metric": "frozen minus facility zone Macro-F1",
+    "point_difference": 0.005089722807943953,
+    "bootstrap_repeats": 2000,
+    "seed": 20260717,
+    "confidence_level": 0.95,
+    "lower": -0.007358760052414528,
+    "upper": 0.0179832382208758,
+    "support_rule_met": false
+  },
+  "conclusion": "confirmatory hypothesis unsupported",
+  "ieee123_locked_topology_accessed": false
+}

@@ -1,0 +1,3 @@
+task,placement,budget,model,accuracy,balanced_accuracy,macro_f1,top3_accuracy,roc_auc,fit_predict_seconds
+fault_detection,submodular_tau_8,30,extra_trees,1.0,1.0,1.0,,1.0,
+faulted_section,submodular_tau_8,30,extra_trees,0.36209887250650474,0.3628779927025541,0.3375103328281035,0.5568083261058109,,7.556238899938762

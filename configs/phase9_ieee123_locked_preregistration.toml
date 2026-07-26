@@ -1,0 +1,32 @@
+protocol_id = "phase9_ieee123_locked_topology_v1"
+frozen_at = "2026-07-13T22:25:00+08:00"
+status = "frozen before first access to tie7_open_l105"
+
+[data]
+simulation_seeds = [20260713, 20260714, 20260715]
+fit_splits = ["train", "validation"]
+test_split = "test"
+test_topology = "tie7_open_l105"
+filter = "operational_prefault == 1 and is_fault == 1"
+
+[method]
+placement = "multi-topology facility coverage"
+tau_hops = 8.0
+sensor_budget = 30
+classifier = "ExtraTreesClassifier"
+n_estimators = 200
+class_weight = "balanced"
+max_features = "sqrt"
+model_seeds = [20260713, 20260714, 20260715, 20260716, 20260717]
+
+[baselines]
+methods = ["random", "mean_degree", "fisher_discriminability", "submodular_alpha_0.25_tau_3", "zone_logdet_beta_0.10_tau_8"]
+
+[evaluation]
+primary_metric = "Macro-F1 averaged over 3 simulation seeds and 5 model seeds"
+secondary_metrics = ["accuracy", "balanced accuracy", "Top-3 accuracy"]
+confidence_interval = "paired bootstrap over 15 simulation/model replicate differences, 10000 resamples"
+support_rule = "facility tau8 mean Macro-F1 exceeds random and mean-degree means"
+test_time_retuning = false
+post_test_retuning = false
+

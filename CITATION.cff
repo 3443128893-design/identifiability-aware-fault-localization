@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its result tables, please cite the associated manuscript and archived software release."
+title: "Identifiability-aware hierarchical fault localization under sparse sensing"
+type: software
+authors:
+  - family-names: Xiang
+    given-names: Weidong
+    affiliation: Zhanjiang University of Science and Technology
+  - family-names: Zhang
+    given-names: Yandi
+    affiliation: Zhanjiang University of Science and Technology
+version: 0.1.0
+date-released: 2026-07-26
+doi: "10.5281/zenodo.21607492"
+abstract: "Reproducibility package for topology-coverage sensor placement and cross-feeder validation of sparse-sensing distribution-grid fault localization."
+keywords:
+  - distribution network
+  - fault localization
+  - sensor placement
+  - submodular optimization
+  - OpenDSS
+repository-code: "https://github.com/3443128893-design/identifiability-aware-fault-localization"
+url: "https://doi.org/10.5281/zenodo.21607492"
+license: MIT

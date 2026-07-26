@@ -1,0 +1,18 @@
+{
+  "freeze_date": "2026-07-13",
+  "freeze_stage": "before IEEE 8500 evaluation and IEEE 123 locked-test access",
+  "selected_method": {
+    "alpha": 0.25,
+    "tau_hops": 8.0,
+    "sensor_budget": 30,
+    "localization_model": "ExtraTreesClassifier, 200 trees, balanced, sqrt features"
+  },
+  "selection_evidence": {
+    "independent_scenario_seeds": [20260713, 20260714, 20260715],
+    "validation_macro_f1_tau_8": [0.337123, 0.337510, 0.335539],
+    "mean_validation_macro_f1_tau_8": 0.336724,
+    "test_topology_used": false,
+    "ieee8500_results_used": false
+  },
+  "post_freeze_rule": "No method or hyperparameter changes based on external or locked-test outcomes."
+}

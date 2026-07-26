@@ -1,0 +1,126 @@
+{
+  "split": "validation only",
+  "test_split_used": false,
+  "results": [
+    {
+      "placement": "frozen_joint_alpha_0.25_tau_8",
+      "budget": 30,
+      "model": "linear_sgd_logistic",
+      "accuracy": 0.14057093425605535,
+      "balanced_accuracy": 0.14043584745339133,
+      "macro_f1": 0.13920247674100394,
+      "top3_accuracy": 0.2698961937716263,
+      "seconds": 22.98642089997884
+    },
+    {
+      "placement": "d_optimal",
+      "budget": 30,
+      "model": "linear_sgd_logistic",
+      "accuracy": 0.12283737024221453,
+      "balanced_accuracy": 0.12303443794671864,
+      "macro_f1": 0.12752805951166013,
+      "top3_accuracy": 0.28546712802768165,
+      "seconds": 23.487657600082457
+    },
+    {
+      "placement": "random",
+      "budget": 30,
+      "model": "linear_sgd_logistic",
+      "accuracy": 0.05666089965397924,
+      "balanced_accuracy": 0.05652521617433898,
+      "macro_f1": 0.056473905561065275,
+      "top3_accuracy": 0.15397923875432526,
+      "seconds": 20.67582380003296
+    },
+    {
+      "placement": "facility_coverage",
+      "budget": 30,
+      "model": "linear_sgd_logistic",
+      "accuracy": 0.04498269896193772,
+      "balanced_accuracy": 0.0448268106162843,
+      "macro_f1": 0.046764945003440465,
+      "top3_accuracy": 0.1656574394463668,
+      "seconds": 20.092403699993156
+    },
+    {
+      "placement": "d_optimal",
+      "budget": 30,
+      "model": "nearest_centroid",
+      "accuracy": 0.14359861591695502,
+      "balanced_accuracy": 0.143772179737092,
+      "macro_f1": 0.1298960493114338,
+      "top3_accuracy": 0.3032006920415225,
+      "seconds": 0.5987637999933213
+    },
+    {
+      "placement": "frozen_joint_alpha_0.25_tau_8",
+      "budget": 30,
+      "model": "nearest_centroid",
+      "accuracy": 0.125,
+      "balanced_accuracy": 0.1252186734642875,
+      "macro_f1": 0.10840640193478722,
+      "top3_accuracy": 0.268598615916955,
+      "seconds": 0.644216199987568
+    },
+    {
+      "placement": "random",
+      "budget": 30,
+      "model": "nearest_centroid",
+      "accuracy": 0.09818339100346021,
+      "balanced_accuracy": 0.09831309041835357,
+      "macro_f1": 0.07537484486828042,
+      "top3_accuracy": 0.222318339100346,
+      "seconds": 2.4082468000706285
+    },
+    {
+      "placement": "facility_coverage",
+      "budget": 30,
+      "model": "nearest_centroid",
+      "accuracy": 0.08823529411764706,
+      "balanced_accuracy": 0.08855650522317189,
+      "macro_f1": 0.0647664078142133,
+      "top3_accuracy": 0.2292387543252595,
+      "seconds": 0.7982996000209823
+    },
+    {
+      "placement": "frozen_joint_alpha_0.25_tau_8",
+      "budget": 30,
+      "model": "random_forest",
+      "accuracy": 0.361159169550173,
+      "balanced_accuracy": 0.36100364872294693,
+      "macro_f1": 0.3337132565141222,
+      "top3_accuracy": 0.5566608996539792,
+      "seconds": 24.483922900049947
+    },
+    {
+      "placement": "d_optimal",
+      "budget": 30,
+      "model": "random_forest",
+      "accuracy": 0.35813148788927335,
+      "balanced_accuracy": 0.3582071275053731,
+      "macro_f1": 0.3311894476037192,
+      "top3_accuracy": 0.5601211072664359,
+      "seconds": 24.357836800045334
+    },
+    {
+      "placement": "facility_coverage",
+      "budget": 30,
+      "model": "random_forest",
+      "accuracy": 0.3486159169550173,
+      "balanced_accuracy": 0.3484005598040686,
+      "macro_f1": 0.32289049234531575,
+      "top3_accuracy": 0.5627162629757786,
+      "seconds": 39.09799160005059
+    },
+    {
+      "placement": "random",
+      "budget": 30,
+      "model": "random_forest",
+      "accuracy": 0.3416955017301038,
+      "balanced_accuracy": 0.3414829809566652,
+      "macro_f1": 0.3155674449800821,
+      "top3_accuracy": 0.5384948096885813,
+      "seconds": 32.92037559999153
+    }
+  ]
+}

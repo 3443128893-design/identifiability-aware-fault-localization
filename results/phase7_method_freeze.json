@@ -1,0 +1,18 @@
+{
+  "protocol_id": "phase7_epri_ckt5_external_v1",
+  "frozen_before_external_fault_generation": true,
+  "development_evidence": {
+    "ieee8500_budget_fraction": 0.092879,
+    "ieee8500_budget": 60,
+    "selected_beta": 0.1,
+    "selected_tau_hops": 30.0,
+    "validation_zone_macro_f1": 0.306342,
+    "development_test_zone_macro_f1": 0.312512,
+    "validation_facility_zone_macro_f1": 0.299675,
+    "ieee123_three_seed_boundary": "class-aware LogDet did not beat pure coverage for the 10-class exact-section task"
+  },
+  "external_feeder": "EPRI Circuit 5, official OpenDSS revision 4166",
+  "external_fault_responses_accessed": false,
+  "ieee123_locked_test_accessed": false,
+  "full_protocol": "configs/phase7_external_preregistration.toml"
+}

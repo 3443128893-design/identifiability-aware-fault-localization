@@ -1,0 +1,24 @@
+{
+  "date": "2026-07-13",
+  "superseded_freeze": "results/method_freeze.json",
+  "reason": "The predefined IEEE 8500 exact-line external task did not support the frozen method; raw-feature Extra Trees remained near chance for all placements.",
+  "observed_external_test": {
+    "classes": 639,
+    "training_samples_per_class": 8,
+    "frozen_joint_budget30_macro_f1": 0.0,
+    "frozen_joint_budget30_top10_accuracy": 0.035994,
+    "best_budget30_top10_accuracy": 0.054773,
+    "result": "central external-generalization hypothesis not supported"
+  },
+  "diagnostic": {
+    "scale_normalized_prototype_joint30_test_accuracy": 0.047731,
+    "scale_normalized_prototype_joint30_top10_accuracy": 0.291080,
+    "interpretation": "Spatial information exists, but raw signatures are dominated by event magnitude and eight samples per class are inadequate for the frozen tree model."
+  },
+  "integrity_actions": [
+    "IEEE 8500 is reclassified as a development feeder and will not be claimed as independent external validation.",
+    "The IEEE 123 locked topology tie7_open_l105 remains unaccessed.",
+    "A scale-invariant method version will be developed without using the locked IEEE 123 topology.",
+    "A new untouched feeder will be selected before the next method freeze."
+  ]
+}

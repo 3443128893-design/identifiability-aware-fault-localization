@@ -1,0 +1,208 @@
+{
+  "source_calibration": [
+    {
+      "mvasc3": 50.0,
+      "mvasc1": 35.0,
+      "expected_source_3ph_current_a": 6939.3061200676175,
+      "measured_source_3ph_current_a": 6938.961644646192,
+      "relative_error": 4.96411911313407e-05
+    },
+    {
+      "mvasc3": 100.0,
+      "mvasc1": 70.0,
+      "expected_source_3ph_current_a": 13878.612240135235,
+      "measured_source_3ph_current_a": 13877.522589514505,
+      "relative_error": 7.851293788430021e-05
+    },
+    {
+      "mvasc3": 200.0,
+      "mvasc1": 140.0,
+      "expected_source_3ph_current_a": 27757.22448027047,
+      "measured_source_3ph_current_a": 27753.435639734922,
+      "relative_error": 0.00013649925763438631
+    }
+  ],
+  "operating_cases": [
+    {
+      "topology_id": "base",
+      "load_multiplier": 0.6,
+      "pv_penetration": 0.0,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 278,
+      "voltage_min_pu": 0.9844817209660466,
+      "voltage_max_pu": 1.0464084752774891
+    },
+    {
+      "topology_id": "base",
+      "load_multiplier": 1.0,
+      "pv_penetration": 0.4,
+      "irradiance": 0.7,
+      "converged": true,
+      "num_nodes": 278,
+      "voltage_min_pu": 0.9760033807732119,
+      "voltage_max_pu": 1.0501929080051213
+    },
+    {
+      "topology_id": "base",
+      "load_multiplier": 1.4,
+      "pv_penetration": 0.6,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 278,
+      "voltage_min_pu": 0.9622177394448821,
+      "voltage_max_pu": 1.0757236087119462
+    },
+    {
+      "topology_id": "tie7_open_l51",
+      "load_multiplier": 0.6,
+      "pv_penetration": 0.0,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9844812998649686,
+      "voltage_max_pu": 1.0464082298226742
+    },
+    {
+      "topology_id": "tie7_open_l51",
+      "load_multiplier": 1.0,
+      "pv_penetration": 0.4,
+      "irradiance": 0.7,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9760032707575227,
+      "voltage_max_pu": 1.050192764374636
+    },
+    {
+      "topology_id": "tie7_open_l51",
+      "load_multiplier": 1.4,
+      "pv_penetration": 0.6,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9622176264336321,
+      "voltage_max_pu": 1.0757234627284478
+    },
+    {
+      "topology_id": "tie7_open_l45",
+      "load_multiplier": 0.6,
+      "pv_penetration": 0.0,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9808867998216042,
+      "voltage_max_pu": 1.0459356628502974
+    },
+    {
+      "topology_id": "tie7_open_l45",
+      "load_multiplier": 1.0,
+      "pv_penetration": 0.4,
+      "irradiance": 0.7,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9733441509779907,
+      "voltage_max_pu": 1.0502513141460015
+    },
+    {
+      "topology_id": "tie7_open_l45",
+      "load_multiplier": 1.4,
+      "pv_penetration": 0.6,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9608697954807326,
+      "voltage_max_pu": 1.0761137293167358
+    },
+    {
+      "topology_id": "tie7_open_l36",
+      "load_multiplier": 0.6,
+      "pv_penetration": 0.0,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9781773575001333,
+      "voltage_max_pu": 1.0518108075271235
+    },
+    {
+      "topology_id": "tie7_open_l36",
+      "load_multiplier": 1.0,
+      "pv_penetration": 0.4,
+      "irradiance": 0.7,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9686521391278747,
+      "voltage_max_pu": 1.05492157720969
+    },
+    {
+      "topology_id": "tie7_open_l36",
+      "load_multiplier": 1.4,
+      "pv_penetration": 0.6,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9563069431975832,
+      "voltage_max_pu": 1.076096451314115
+    },
+    {
+      "topology_id": "tie7_open_l68",
+      "load_multiplier": 0.6,
+      "pv_penetration": 0.0,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9678445150543982,
+      "voltage_max_pu": 1.044555447393799
+    },
+    {
+      "topology_id": "tie7_open_l68",
+      "load_multiplier": 1.0,
+      "pv_penetration": 0.4,
+      "irradiance": 0.7,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9591960903182373,
+      "voltage_max_pu": 1.049995079890067
+    },
+    {
+      "topology_id": "tie7_open_l68",
+      "load_multiplier": 1.4,
+      "pv_penetration": 0.6,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9491595112727171,
+      "voltage_max_pu": 1.0756446776724293
+    },
+    {
+      "topology_id": "tie7_open_l105",
+      "load_multiplier": 0.6,
+      "pv_penetration": 0.0,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9670218455722875,
+      "voltage_max_pu": 1.0453606900515726
+    },
+    {
+      "topology_id": "tie7_open_l105",
+      "load_multiplier": 1.0,
+      "pv_penetration": 0.4,
+      "irradiance": 0.7,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9542175845729495,
+      "voltage_max_pu": 1.0500452548432226
+    },
+    {
+      "topology_id": "tie7_open_l105",
+      "load_multiplier": 1.4,
+      "pv_penetration": 0.6,
+      "irradiance": 1.0,
+      "converged": true,
+      "num_nodes": 275,
+      "voltage_min_pu": 0.9346960384733501,
+      "voltage_max_pu": 1.0694108810416336
+    }
+  ],
+  "pv_model_scope": "PVSystem snapshot operating-point model. This validation does not claim EMT-accurate inverter fault-current dynamics."
+}

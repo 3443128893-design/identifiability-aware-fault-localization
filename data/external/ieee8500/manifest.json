@@ -1,0 +1,67 @@
+{
+  "source_revision": 4166,
+  "source_root": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node",
+  "feeder": "IEEE 8500-node test feeder, balanced-load case",
+  "files": {
+    "Master.dss": {
+      "bytes": 829,
+      "sha256": "9bd0e17f33e9ec7e0baa46693abeec069b148cbee8477301d77450f95d601ad8",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/Master.dss?format=raw"
+    },
+    "LineCodes2.DSS": {
+      "bytes": 12249,
+      "sha256": "3fec9199a41696a758eaff7065f86a89477f70898b1bee3295de9c74f154121a",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/LineCodes2.DSS?format=raw"
+    },
+    "Triplex_Linecodes.dss": {
+      "bytes": 786,
+      "sha256": "7dfbfc23e19d8930c9e5ac3302bd9e8e9d52aee9c333e3fc80422f15752a886d",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/Triplex_Linecodes.dss?format=raw"
+    },
+    "Lines.dss": {
+      "bytes": 389011,
+      "sha256": "460eb5e8179bda1926d0d70cf4fc9d8bdd29ab4dd9a101941730749f8a4a663a",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/Lines.dss?format=raw"
+    },
+    "Transformers.dss": {
+      "bytes": 1607,
+      "sha256": "cab397f65f5de08c4d82cf794c03c432b404cd5db7db37ff827869db8344b708",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/Transformers.dss?format=raw"
+    },
+    "LoadXfmrCodes.dss": {
+      "bytes": 118289,
+      "sha256": "422122863efd0268cb125694b0830673baa6ce466157ceea223cb64bcbe0a533",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/LoadXfmrCodes.dss?format=raw"
+    },
+    "Triplex_Lines.DSS": {
+      "bytes": 128587,
+      "sha256": "abf45521bc05a7f9d5c3fa4c94c4f24f7ea9bc984e7086b303ae4a143d77971d",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/Triplex_Lines.DSS?format=raw"
+    },
+    "Loads.dss": {
+      "bytes": 149061,
+      "sha256": "4d5b68a8095bbee59a95ba08255f34b74fcf3d89c0e413df2fc669648fb2d18f",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/Loads.dss?format=raw"
+    },
+    "Capacitors.dss": {
+      "bytes": 927,
+      "sha256": "cc05836176a6715b121619079eb6cef96e77468a3368c8ed44815f2e9d684dcf",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/Capacitors.dss?format=raw"
+    },
+    "CapControls.DSS": {
+      "bytes": 2084,
+      "sha256": "562818b4d905f391e88ed58efcd54150d4296d6cfb355f8abac32c969a290348",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/CapControls.DSS?format=raw"
+    },
+    "Regulators.dss": {
+      "bytes": 3033,
+      "sha256": "041f353f55076feaaf751bbb20551226f8727ddfbdfc5101cf1b1f222da38617",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/Regulators.dss?format=raw"
+    },
+    "Buscoords.dss": {
+      "bytes": 215233,
+      "sha256": "aa3d71873e595578f8c952dffd16b8cf74d5d811da40e16db8a4f0c72abe8c32",
+      "url": "https://sourceforge.net/p/electricdss/code/4166/tree/trunk/Version8/Distrib/IEEETestCases/8500-Node/Buscoords.dss?format=raw"
+    }
+  }
+}

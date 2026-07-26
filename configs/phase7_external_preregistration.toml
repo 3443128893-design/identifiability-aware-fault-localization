@@ -1,0 +1,57 @@
+protocol_id = "phase7_epri_ckt5_external_v1"
+frozen_at = "2026-07-13T21:05:00+08:00"
+status = "frozen before any Circuit 5 fault-response generation or evaluation"
+
+[integrity]
+development_feeders = ["IEEE 123", "IEEE 8500"]
+external_confirmation_feeder = "EPRI Circuit 5"
+official_source_revision = 4166
+base_topology_inspected = true
+fault_responses_inspected = false
+ieee123_locked_topology_accessed = false
+
+[data]
+fault_candidate_rule = "enabled three-phase lines whose terminal-1 bus has kVBase >= 4.0 and whose two terminals share phases 1,2,3"
+samples_per_faulted_line = 24
+train_samples_per_line = 16
+validation_samples_per_line = 4
+test_samples_per_line = 4
+healthy_scenarios = 300
+source_mvasc3 = [200.0, 500.0, 1000.0]
+source_mvasc1 = [140.0, 350.0, 700.0]
+load_multiplier_range = [0.70, 1.30]
+fault_resistance_bins_ohm = [[0.01, 0.1], [0.1, 1.0], [1.0, 10.0], [10.0, 100.0]]
+balanced_load_model = true
+added_der = false
+random_seed = 20260716
+
+[task]
+primary = "topology-defined protection-zone localization"
+secondary = "exact faulted-line localization"
+zone_construction = "deterministic farthest-point graph Voronoi; anchors and assignments use topology only"
+target_lines_per_zone = 10
+
+[placement]
+candidate_sensors = "end buses of eligible faulted lines"
+primary_budget_rule = "ceil(0.10 * candidate_sensor_bus_count)"
+secondary_budget_rule = "ceil(0.05 * candidate_sensor_bus_count)"
+response = "L2-normalized mean absolute three-phase voltage-change signature"
+objective = "beta * normalized zone-aware logdet + (1-beta) * multi-topology facility coverage"
+beta = 0.10
+tau_hops = 30.0
+selection_reason = "highest IEEE 8500 validation zone Macro-F1 at the approximately 10 percent sensor budget"
+baselines = ["facility coverage with beta=0", "random placement over 50 fixed seeds", "degree ranking"]
+
+[classifier]
+name = "cosine nearest class prototype"
+training_data = "Circuit 5 training split only"
+hyperparameter_tuning_on_circuit5 = false
+
+[evaluation]
+primary_metric = "test protection-zone Macro-F1"
+secondary_metrics = ["zone accuracy", "zone Top-3 accuracy", "exact-line accuracy", "exact-line Top-10 accuracy"]
+confidence_interval = "paired scenario bootstrap, 2000 resamples, seed 20260717"
+confirmatory_comparator = "facility coverage with the same primary budget"
+support_rule = "frozen method minus facility-coverage zone Macro-F1 is positive and its paired bootstrap 95 percent lower bound is greater than zero"
+fallback_interpretation = "if the support rule fails, report the hypothesis as unsupported and retain Circuit 5 as the one-shot external result"
+

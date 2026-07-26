@@ -1,0 +1,83 @@
+{
+  "status": "development on IEEE 8500 and Circuit 5 after their confirmatory roles ended",
+  "classifier": "line cosine score + gamma * topology-zone cosine score",
+  "selection_metric": "mean validation exact-line Macro-F1 across two development feeders",
+  "selected_gamma": 0.0,
+  "validation_by_gamma": [
+    {
+      "gamma": 0.0,
+      "exact_line_accuracy": 0.05438473754403818,
+      "exact_line_macro_f1": 0.043450744911410225,
+      "exact_line_top3_accuracy": 0.1444057062682609,
+      "exact_line_top10_accuracy": 0.3620776382432526
+    },
+    {
+      "gamma": 0.1,
+      "exact_line_accuracy": 0.04906739286292468,
+      "exact_line_macro_f1": 0.03753690426873372,
+      "exact_line_top3_accuracy": 0.13886383434707864,
+      "exact_line_top10_accuracy": 0.3628022926833029
+    },
+    {
+      "gamma": 0.25,
+      "exact_line_accuracy": 0.04744462946259935,
+      "exact_line_macro_f1": 0.0356201929174922,
+      "exact_line_top3_accuracy": 0.14065330681406446,
+      "exact_line_top10_accuracy": 0.3619041837230278
+    },
+    {
+      "gamma": 0.5,
+      "exact_line_accuracy": 0.04526392068888427,
+      "exact_line_macro_f1": 0.034045442292669065,
+      "exact_line_top3_accuracy": 0.13600954385315728,
+      "exact_line_top10_accuracy": 0.3669391829906643
+    },
+    {
+      "gamma": 1.0,
+      "exact_line_accuracy": 0.04627092054241156,
+      "exact_line_macro_f1": 0.0345831836270228,
+      "exact_line_top3_accuracy": 0.13321307153264414,
+      "exact_line_top10_accuracy": 0.3682285282576686
+    },
+    {
+      "gamma": 2.0,
+      "exact_line_accuracy": 0.045488447928953034,
+      "exact_line_macro_f1": 0.034222945062310065,
+      "exact_line_top3_accuracy": 0.13304636246598364,
+      "exact_line_top10_accuracy": 0.3685619463909896
+    },
+    {
+      "gamma": 4.0,
+      "exact_line_accuracy": 0.044872684382155,
+      "exact_line_macro_f1": 0.03348644359170502,
+      "exact_line_top3_accuracy": 0.13226388985252513,
+      "exact_line_top10_accuracy": 0.3673304192973936
+    }
+  ],
+  "selected_development_test": [
+    {
+      "feeder": "IEEE8500",
+      "split": "test",
+      "gamma": 0.0,
+      "sensor_budget": 60,
+      "zone_accuracy": 0.3114241001564945,
+      "zone_macro_f1": 0.30554678187285567,
+      "exact_line_accuracy": 0.050078247261345854,
+      "exact_line_macro_f1": 0.03525963443433174,
+      "exact_line_top3_accuracy": 0.13849765258215962,
+      "exact_line_top10_accuracy": 0.3137715179968701
+    },
+    {
+      "feeder": "EPRI_Ckt5",
+      "split": "test",
+      "gamma": 0.0,
+      "sensor_budget": 21,
+      "zone_accuracy": 0.4088669950738916,
+      "zone_macro_f1": 0.39993609806112657,
+      "exact_line_accuracy": 0.08374384236453201,
+      "exact_line_macro_f1": 0.06569086156581772,
+      "exact_line_top3_accuracy": 0.21305418719211822,
+      "exact_line_top10_accuracy": 0.5024630541871922
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "dataset_version": "ieee123_phase5_robust_v1",
+  "development_filter": "operational_prefault == 1",
+  "train_rows": 10449,
+  "validation_rows": 2592,
+  "test_split_evaluated": false,
+  "comparisons": 1,
+  "best_validation_localization": [
+    {
+      "task": "faulted_section",
+      "placement": "submodular_tau_8",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.36395298215063127,
+      "balanced_accuracy": 0.3642169358371628,
+      "macro_f1": 0.33553925200233653,
+      "top3_accuracy": 0.5459294732259469,
+      "roc_auc": NaN,
+      "fit_predict_seconds": 8.236425900016911
+    }
+  ],
+  "best_validation_detection": [
+    {
+      "task": "fault_detection",
+      "placement": "submodular_tau_8",
+      "budget": 30,
+      "model": "extra_trees",
+      "accuracy": 0.9996141975308642,
+      "balanced_accuracy": 0.9983050847457627,
+      "macro_f1": 0.9990422896371822,
+      "top3_accuracy": NaN,
+      "roc_auc": 1.0,
+      "fit_predict_seconds": NaN
+    }
+  ]
+}

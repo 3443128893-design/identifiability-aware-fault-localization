@@ -1,0 +1,98 @@
+{
+  "independent_simulation_seeds": [
+    20260713,
+    20260714,
+    20260715
+  ],
+  "validation_topology": "tie7_open_l68",
+  "test_topology_used": false,
+  "descriptive_only": "Three independent datasets are insufficient for a high-power hypothesis test; paired scenario bootstrap is reserved for the frozen test.",
+  "aggregate": [
+    {
+      "placement": "facility_coverage",
+      "accuracy_mean": 0.353895,
+      "accuracy_std": 0.012567,
+      "accuracy_min": 0.340398,
+      "accuracy_max": 0.365259,
+      "macro_f1_mean": 0.327721,
+      "macro_f1_std": 0.01171,
+      "macro_f1_min": 0.314508,
+      "macro_f1_max": 0.336815,
+      "top3_accuracy_mean": 0.555329,
+      "top3_accuracy_std": 0.006507,
+      "top3_accuracy_min": 0.54974,
+      "top3_accuracy_max": 0.562473
+    },
+    {
+      "placement": "fisher_discriminability",
+      "accuracy_mean": 0.300799,
+      "accuracy_std": 0.005421,
+      "accuracy_min": 0.295848,
+      "accuracy_max": 0.306592,
+      "macro_f1_mean": 0.268362,
+      "macro_f1_std": 0.004705,
+      "macro_f1_min": 0.265322,
+      "macro_f1_max": 0.273782,
+      "top3_accuracy_mean": 0.469412,
+      "top3_accuracy_std": 0.012596,
+      "top3_accuracy_min": 0.461938,
+      "top3_accuracy_max": 0.483955
+    },
+    {
+      "placement": "frozen_joint_alpha_0.25_tau_8",
+      "accuracy_mean": 0.363413,
+      "accuracy_std": 0.001144,
+      "accuracy_min": 0.362099,
+      "accuracy_max": 0.364187,
+      "macro_f1_mean": 0.336724,
+      "macro_f1_std": 0.001044,
+      "macro_f1_min": 0.335539,
+      "macro_f1_max": 0.33751,
+      "top3_accuracy_mean": 0.548519,
+      "top3_accuracy_std": 0.007345,
+      "top3_accuracy_min": 0.54282,
+      "top3_accuracy_max": 0.556808
+    },
+    {
+      "placement": "random",
+      "accuracy_mean": 0.336375,
+      "accuracy_std": 0.012307,
+      "accuracy_min": 0.322203,
+      "accuracy_max": 0.344362,
+      "macro_f1_mean": 0.30811,
+      "macro_f1_std": 0.008162,
+      "macro_f1_min": 0.29869,
+      "macro_f1_max": 0.313079,
+      "top3_accuracy_mean": 0.531452,
+      "top3_accuracy_std": 0.015774,
+      "top3_accuracy_min": 0.513443,
+      "top3_accuracy_max": 0.54282
+    }
+  ],
+  "selected_minus_baseline_macro_f1": {
+    "facility_coverage": {
+      "per_seed": [
+        0.022615,
+        0.00567,
+        -0.001276
+      ],
+      "mean": 0.009003045042267918
+    },
+    "random": {
+      "per_seed": [
+        0.024562,
+        0.038821,
+        0.02246
+      ],
+      "mean": 0.028614598818308894
+    },
+    "fisher_discriminability": {
+      "per_seed": [
+        0.071801,
+        0.063729,
+        0.069557
+      ],
+      "mean": 0.068362004604635
+    }
+  }
+}

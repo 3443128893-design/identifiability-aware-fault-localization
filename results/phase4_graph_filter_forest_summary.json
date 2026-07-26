@@ -1,0 +1,56 @@
+{
+  "model": "two fixed normalized-adjacency propagation steps + random forest",
+  "is_trainable_gnn": false,
+  "selection_split": "validation topology only",
+  "test_split_evaluated": false,
+  "results": [
+    {
+      "placement": "multi_topology_coverage",
+      "budget": 15,
+      "accuracy": 0.2934472934472934,
+      "macro_f1": 0.2729472229180002,
+      "top3_accuracy": 0.45584045584045585,
+      "fit_predict_seconds": 16.490172200021334
+    },
+    {
+      "placement": "hybrid_alpha_0.5",
+      "budget": 20,
+      "accuracy": 0.2905982905982906,
+      "macro_f1": 0.2639604275197496,
+      "top3_accuracy": 0.45014245014245013,
+      "fit_predict_seconds": 14.813591299927793
+    },
+    {
+      "placement": "multi_topology_coverage",
+      "budget": 30,
+      "accuracy": 0.2905982905982906,
+      "macro_f1": 0.26279196321569204,
+      "top3_accuracy": 0.4672364672364672,
+      "fit_predict_seconds": 21.99451410002075
+    },
+    {
+      "placement": "hybrid_alpha_0.5",
+      "budget": 10,
+      "accuracy": 0.27635327635327633,
+      "macro_f1": 0.25231010679728627,
+      "top3_accuracy": 0.4444444444444444,
+      "fit_predict_seconds": 11.062390199978836
+    },
+    {
+      "placement": "hybrid_alpha_0.5",
+      "budget": 30,
+      "accuracy": 0.27635327635327633,
+      "macro_f1": 0.24881521491690986,
+      "top3_accuracy": 0.452991452991453,
+      "fit_predict_seconds": 20.013377900002524
+    },
+    {
+      "placement": "train_voltage_sensitivity",
+      "budget": 30,
+      "accuracy": 0.19658119658119658,
+      "macro_f1": 0.18085944187639102,
+      "top3_accuracy": 0.37037037037037035,
+      "fit_predict_seconds": 7.3592630999628454
+    }
+  ]
+}

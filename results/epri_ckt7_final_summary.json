@@ -1,0 +1,71 @@
+{
+  "protocol_id": "phase8_epri_ckt7_final_external_v1",
+  "one_shot_final_external_evaluation_completed": true,
+  "facility_test_results": {
+    "placement": "facility_coverage_tau_30",
+    "budget": 21,
+    "split": "test",
+    "zone_accuracy": 0.5185643564356436,
+    "zone_macro_f1": 0.5171650752065846,
+    "zone_top3_accuracy": 0.8316831683168316,
+    "exact_line_accuracy": 0.10148514851485149,
+    "exact_line_macro_f1": 0.0747264540531679,
+    "exact_line_top10_accuracy": 0.5952970297029703
+  },
+  "degree_test_results": {
+    "placement": "degree_ranking",
+    "budget": 21,
+    "split": "test",
+    "zone_accuracy": 0.3094059405940594,
+    "zone_macro_f1": 0.269815911697889,
+    "zone_top3_accuracy": 0.5160891089108911,
+    "exact_line_accuracy": 0.0594059405940594,
+    "exact_line_macro_f1": 0.03969276123583914,
+    "exact_line_top10_accuracy": 0.3725247524752475
+  },
+  "random_50_test_summary": {
+    "zone_accuracy": {
+      "mean": 0.43960396039603955,
+      "std": 0.039644194303414385,
+      "median": 0.44245049504950495,
+      "min": 0.3502475247524752,
+      "max": 0.5099009900990099
+    },
+    "zone_macro_f1": {
+      "mean": 0.43145948279357715,
+      "std": 0.038271487909221365,
+      "median": 0.43030251413645254,
+      "min": 0.33591349189330755,
+      "max": 0.500270003110686
+    },
+    "zone_top3_accuracy": {
+      "mean": 0.7881188118811882,
+      "std": 0.03367257668208603,
+      "median": 0.7933168316831684,
+      "min": 0.7103960396039604,
+      "max": 0.8391089108910891
+    },
+    "exact_line_macro_f1": {
+      "mean": 0.07423865007240976,
+      "std": 0.010177720177588504,
+      "median": 0.07443939376688258,
+      "min": 0.049069153390517754,
+      "max": 0.09496012925491239
+    },
+    "exact_line_top10_accuracy": {
+      "mean": 0.5485643564356435,
+      "std": 0.03968876679690837,
+      "median": 0.5544554455445545,
+      "min": 0.4504950495049505,
+      "max": 0.6386138613861386
+    }
+  },
+  "rules": {
+    "absolute_rule_met": true,
+    "placement_rule_met": true,
+    "hierarchy_descriptive_rule_met": true,
+    "random_zone_macro_f1_median": 0.43030251413645254,
+    "overall_support_rule_met": true
+  },
+  "ieee123_locked_topology_accessed": false
+}

@@ -1,0 +1,29 @@
+[dataset]
+version = "ieee123_phase5_robust_v1"
+seed = 20260713
+samples_per_active_line_per_topology = 20
+healthy_samples_per_topology = 300
+canonical_nodes = 274
+
+[source]
+cases_mvasc3_mvasc1 = [[50.0, 35.0], [100.0, 70.0], [200.0, 140.0]]
+x1r1 = 10.0
+x0r0 = 3.0
+
+[healthy_events]
+load_relative_drift_max = 0.03
+irradiance_absolute_drift_max = 0.05
+description = "Benign operating-point change, not an electrical fault"
+
+[measurement_robustness]
+voltage_noise_percent = [0.0, 0.5, 1.0, 2.0]
+angle_noise_degrees = [0.0, 0.1, 0.2, 0.5]
+missing_sensor_fraction = [0.0, 0.1, 0.2, 0.3, 0.4]
+application = "Applied online during model training/evaluation; clean simulations remain immutable"
+
+[placement]
+facility_similarity = "exp(-shortest_path_hops / tau)"
+tau_hops = 3.0
+submodular_alpha = [0.25, 0.5, 0.75]
+discriminability = "training-only Fisher ratio of bus voltage-change magnitude by faulted line"
+

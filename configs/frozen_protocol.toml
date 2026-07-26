@@ -1,0 +1,51 @@
+[freeze]
+date = "2026-07-13"
+status = "frozen before IEEE 8500 evaluation and IEEE 123 locked-test access"
+development_datasets = ["ieee123_phase5_robust_v1", "ieee123_phase5_seed2", "ieee123_phase5_seed3"]
+locked_main_test_topology = "tie7_open_l105"
+
+[placement]
+method = "discriminability-aware multi-topology monotone submodular greedy"
+alpha = 0.25
+tau_hops = 8.0
+sensor_budget = 30
+discriminability = "training-only Fisher ratio of mean absolute three-phase voltage change by faulted line"
+coverage = "mean facility-location similarity over four training topologies"
+similarity = "exp(-shortest_path_hops / 8.0)"
+maximum_reported_budget = 30
+
+[localization_model]
+family = "ExtraTreesClassifier"
+n_estimators = 200
+class_weight = "balanced"
+max_features = "sqrt"
+model_seeds = [20260713, 20260714, 20260715, 20260716, 20260717]
+
+[detection_model]
+family = "ExtraTreesClassifier"
+n_estimators = 200
+training = "clean plus two bounded random-corruption copies"
+threshold = "selected on a training-only stratified 80/20 calibration split"
+
+[primary_metrics]
+localization = ["macro_f1", "accuracy", "top3_accuracy"]
+detection = ["macro_f1", "balanced_accuracy", "roc_auc"]
+uncertainty = "five model seeds plus paired scenario bootstrap confidence intervals"
+
+[comparison]
+budget = 30
+methods = [
+  "random",
+  "mean_degree",
+  "fisher_discriminability",
+  "mutual_information",
+  "mrmr_beta_0.5",
+  "d_optimal",
+  "facility_coverage",
+  "submodular_alpha_0.25_tau_8",
+]
+
+[integrity]
+external_parameters_retuned = false
+locked_test_parameters_retuned = false
+rule = "After this freeze, external and locked-test outcomes may change conclusions but may not change the method or hyperparameters."

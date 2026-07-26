@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gridfault"
+version = "0.1.0"
+description = "Budget-aware sensor placement and faulted-section identification"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy>=2.0,<3",
+  "pandas>=2.2,<4",
+  "opendssdirect.py>=0.9,<1",
+]
+
+[project.optional-dependencies]
+analysis = [
+  "matplotlib>=3.9,<4",
+  "scikit-learn>=1.5,<2",
+  "scipy>=1.14,<2",
+  "seaborn>=0.13,<1",
+]
+ml = [
+  "torch>=2.5,<3",
+  "torch-geometric>=2.6,<3",
+]
+dev = [
+  "pytest>=8,<10",
+  "ruff>=0.9,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+

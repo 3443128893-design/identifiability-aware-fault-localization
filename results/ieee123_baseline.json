@@ -1,0 +1,12 @@
+{
+  "converged": true,
+  "dss_version": "DSS C-API Library version 0.14.5 revision 87d85c2622c8281b92255335bc7c09b11191b21d based on OpenDSS SVN 3723 [FPC 3.2.2] (64-bit build) MVMULT INCREMENTAL_Y CONTEXT_API PM 20240329033747; License Status: Open \nDSS-Python version: 0.15.7\nOpenDSSDirect.py version: 0.9.4",
+  "master_file": "data\\external\\ieee123\\IEEE123Master.dss",
+  "num_buses": 132,
+  "num_nodes": 278,
+  "num_voltage_values": 278,
+  "voltage_min_pu": 0.9792110315255476,
+  "voltage_max_pu": 1.0499609311749938,
+  "active_losses_w": 95976.70733998535,
+  "reactive_losses_var": 192499.3570109821
+}

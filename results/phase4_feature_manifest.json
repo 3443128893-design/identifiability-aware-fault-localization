@@ -1,0 +1,22 @@
+{
+  "shape": [
+    2469,
+    130,
+    3,
+    6
+  ],
+  "dtype": "float32",
+  "scenario_count": 2469,
+  "bus_count": 130,
+  "phases": 3,
+  "feature_names": [
+    "prefault_voltage_pu",
+    "postfault_voltage_pu",
+    "voltage_change_pu",
+    "sin_angle_change",
+    "cos_angle_change",
+    "availability_mask"
+  ],
+  "missing_phase_encoding": "all values zero including availability mask",
+  "test_labels_or_split_used": false
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Identifiability-aware hierarchical fault localization under sparse sensing",
+  "description": "Reproducibility package for topology-coverage sensor placement and cross-feeder validation of sparse-sensing distribution-grid fault localization. The archive contains frozen protocols, Python source code, feeder manifests, sensor placements, machine-readable result tables, and publication figures. Source code is licensed under MIT; the authors' original tables, figures, documentation, and metadata are licensed under CC BY 4.0. Third-party feeder inputs are not redistributed.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Xiang, Weidong",
+      "affiliation": "Zhanjiang University of Science and Technology"
+    },
+    {
+      "name": "Zhang, Yandi",
+      "affiliation": "Zhanjiang University of Science and Technology"
+    }
+  ],
+  "keywords": [
+    "distribution network",
+    "fault localization",
+    "sensor placement",
+    "submodular optimization",
+    "OpenDSS"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "doi": "10.5281/zenodo.21607492",
+  "version": "v0.1.0",
+  "publication_date": "2026-07-26"
+}

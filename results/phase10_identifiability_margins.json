@@ -1,0 +1,45 @@
+{
+  "analysis_role": "training-only descriptive identifiability diagnostic",
+  "test_rows_used": false,
+  "feeder": "EPRI Circuit 7",
+  "placement": "facility_coverage_tau_30",
+  "sensor_budget": 21,
+  "features": "event-L2-normalized voltage-change and angle-change components",
+  "distance": "diagonal pooled-within-class Mahalanobis distance between class centroids",
+  "interpretation": "Under equal Gaussian covariance and equal class priors, pairwise Bayes correct probability is Phi(delta/2); this is a diagnostic model, not a guarantee for Extra Trees.",
+  "pairwise_summary": {
+    "all_exact_line_pairs": {
+      "classes": 202,
+      "training_events": 3232,
+      "pair_count": 20301,
+      "delta_min": 0.3999322321124151,
+      "delta_p05": 1.9082618955952335,
+      "delta_median": 4.108231247105526,
+      "pairwise_accuracy_p05": 0.8299913187680772,
+      "pairs_below_delta_2": 1223,
+      "fraction_below_delta_2": 0.06024333776661248
+    },
+    "cross_zone_line_pairs": {
+      "classes": 21,
+      "training_events": 3232,
+      "pair_count": 19093,
+      "delta_min": 0.5955675494543398,
+      "delta_p05": 2.0834817592707604,
+      "delta_median": 4.18503178416003,
+      "pairwise_accuracy_p05": 0.8512340829513706,
+      "pairs_below_delta_2": 789,
+      "fraction_below_delta_2": 0.04132404546168753
+    },
+    "within_zone_line_pairs": {
+      "classes": 21,
+      "training_events": 3232,
+      "pair_count": 1208,
+      "delta_min": 0.3999322321124151,
+      "delta_p05": 1.0206521066798004,
+      "delta_median": 2.4056455519169893,
+      "pairwise_accuracy_p05": 0.6950884658682092,
+      "pairs_below_delta_2": 434,
+      "fraction_below_delta_2": 0.35927152317880795
+    }
+  }
+}
