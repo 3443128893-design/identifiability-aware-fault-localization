@@ -1,6 +1,6 @@
 # Direct project environment versions validated on 2026-07-13.
 # Transitive versions are recorded by the run manifest in later experiments.
-gridfault==0.1.0
+gridfault==0.1.1
 numpy==2.3.5
 pandas==3.0.1
 opendssdirect.py==0.9.4
@@ -8,4 +8,3 @@ dss-python==0.15.7
 dss-python-backend==0.14.5
 pytest==9.1.1
 ruff==0.15.21
-

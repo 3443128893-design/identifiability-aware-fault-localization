@@ -52,7 +52,7 @@ def main() -> None:
     compile_case(SOURCE_CASES[1], 1.0)
     voltages = [value for value in dss.Circuit.AllBusMagPu() if value > 1e-8]
     report = {
-        "official_master": str(MASTER),
+        "official_master": MASTER.relative_to(ROOT).as_posix(),
         "converged": bool(dss.Solution.Converged()),
         "buses": dss.Circuit.NumBuses(),
         "nodes": dss.Circuit.NumNodes(),

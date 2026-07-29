@@ -9,9 +9,9 @@ authors:
   - family-names: Zhang
     given-names: Yandi
     affiliation: Zhanjiang University of Science and Technology
-version: 0.1.0
-date-released: 2026-07-26
-doi: "10.5281/zenodo.21607492"
+version: 0.1.1
+date-released: 2026-07-29
+doi: "10.5281/zenodo.21650673"
 abstract: "Reproducibility package for topology-coverage sensor placement and cross-feeder validation of sparse-sensing distribution-grid fault localization."
 keywords:
   - distribution network
@@ -20,5 +20,5 @@ keywords:
   - submodular optimization
   - OpenDSS
 repository-code: "https://github.com/3443128893-design/identifiability-aware-fault-localization"
-url: "https://doi.org/10.5281/zenodo.21607492"
+url: "https://doi.org/10.5281/zenodo.21650673"
 license: MIT

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gridfault"
-version = "0.1.0"
+version = "0.1.1"
 description = "Budget-aware sensor placement and faulted-section identification"
 requires-python = ">=3.12,<3.13"
 dependencies = [
@@ -38,4 +38,3 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 88
 target-version = "py312"
-
