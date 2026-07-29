@@ -1,5 +1,5 @@
 {
-  "official_master": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-07-12\\sci-sci\\data\\external\\ieee8500\\Master.dss",
+  "official_master": "data/external/ieee8500/Master.dss",
   "converged": true,
   "buses": 4876,
   "nodes": 8531,

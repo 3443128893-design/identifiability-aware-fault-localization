@@ -8,7 +8,7 @@ The repository contains the experiment configurations, frozen protocols, Python 
 
 ## Repository status
 
-This repository is the author-approved reproducibility package for public archival. The version-specific Zenodo DOI is [10.5281/zenodo.21607492](https://doi.org/10.5281/zenodo.21607492).
+This repository is the author-approved reproducibility package for public archival. The version-specific Zenodo DOI is [10.5281/zenodo.21650673](https://doi.org/10.5281/zenodo.21650673).
 
 ## Contents
 
@@ -51,7 +51,7 @@ The chronological protocol and the distinction between development and locked ev
 - Weidong Xiang, Zhanjiang University of Science and Technology
 - Yandi Zhang, Zhanjiang University of Science and Technology
 
-Corresponding author: Weidong Xiang (`34443128893@qq.com`).
+Corresponding author: Weidong Xiang (`18963911774@163.com`).
 
 ## Citation and DOI
 
@@ -59,7 +59,7 @@ Citation metadata are provided in `CITATION.cff`. Cite the version-specific Zeno
 
 Repository: <https://github.com/3443128893-design/identifiability-aware-fault-localization>
 
-Version archive: <https://doi.org/10.5281/zenodo.21607492>
+Version archive: <https://doi.org/10.5281/zenodo.21650673>
 
 ## License
 
